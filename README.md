@@ -2,6 +2,8 @@
 
 **Computer Science & Robotics teacher · CS master's student at Ball State University · ML systems builder**
 
+[Resume](https://github.com/goldbar123467/Resume)
+
 ## About me
 
 Hello! I am a Computer Science and Robotics teacher at an elementary/middle school in the United States. My main goal as a teacher is to instill in my students the love and passion for computer science that I have. Outside of the classroom, I am working on my Master's in Computer Science at Ball State University. In my free time I enjoy competing in Kaggle competitions and working on independent machine learning projects. Below you will find some of my research papers and projects, along with my other work.
@@ -98,5 +100,6 @@ Final leaderboard placements from 15 Kaggle competitions:
 
 ## Elsewhere
 
+- [Resume](https://github.com/goldbar123467/Resume)
 - [Hugging Face](https://huggingface.co/clarkkitchen22)
 - [LinkedIn](https://www.linkedin.com/in/clark-kitchen-37540219b/)
