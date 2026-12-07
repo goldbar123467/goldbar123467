@@ -12,7 +12,7 @@ Hello! I am a Computer Science and Robotics teacher at an elementary/middle scho
 
 ### [PPO Checkers](https://github.com/goldbar123467/PPO-Checkers)
 
-An end-to-end PPO self-play system for American checkers, covering the rules engine, vectorized training, checkpoint evaluation, model export, and a deployed neural opponent. It is the trained agent behind the [checkers research proposal](research/training-time-search-vs-self-play-ppo-checkers.pdf) below.
+An end-to-end PPO self-play system for American checkers, covering the rules engine, vectorized training, checkpoint evaluation, model export, and a deployed neural opponent. It is the trained agent behind the [checkers research paper](research/training-time-search-vs-self-play-ppo-checkers-paper.pdf) below.
 
 - **470,410-parameter** residual policy/value network, trained from self-play alone with no expert games
 - **50,331,648** training transitions on an RTX 5070
@@ -39,15 +39,16 @@ A blocky, isometric action RPG that runs in the browser, with a server-authorita
 
 Papers from my graduate coursework in computer science at Ball State University.
 
-### [Training Time? Search versus Self-Play PPO Agent in Checkers](research/training-time-search-vs-self-play-ppo-checkers.pdf)
+### [Training Time? Search versus Self-Play PPO Agent in Checkers](research/training-time-search-vs-self-play-ppo-checkers-paper.pdf)
 
-**Research proposal | October 2026**
+**Research paper | December 2026** · [Research proposal | October 2026](research/training-time-search-vs-self-play-ppo-checkers.pdf)
 
-Is it cheaper to train a neural network once, or to search deeper on every move? This proposal measures the exchange rate between training compute and search compute in checkers. A self-play PPO agent's value head replaces the material-count evaluation inside alpha-beta search, and nine log-spaced checkpoints (0.2M to 50.3M self-play transitions) are each matched against a fixed opponent to find the smallest search budget that reaches a target score. Fitting `log10 n_S*(C) = α − β log10 C` gives the exchange rate `β`, with uncertainty from 1,000 bootstrap resamples of the openings.
+Is it cheaper to train a neural network once, or to search deeper on every move? This paper measures the exchange rate between training compute and search compute in checkers. Five seeded self-play PPO runs each produced nine log-spaced checkpoints (0.2M to 50.3M self-play transitions). Each checkpoint's value head replaced the material-count evaluation inside alpha-beta search, and the checkpoint played a fixed search opponent, mat6, at increasing depth to find the smallest search budget that ties it. Fitting `log10 n_S*(C) = α − β log10 C` gives the exchange rate `β`, with uncertainty from 1,000 bootstrap resamples of the openings.
 
-Preliminary results: the selected checkpoint scores **0.9005** against Minimax-2 (354 wins, 70 draws, 8 losses over 432 color-balanced games) and **432/0/0** against a random player.
-
-**Full research paper coming soon.**
+- **Training replaced search at a steady rate.** The mean exchange rate across the five seeds was **β = 0.845** (95% interval 0.765–0.926): about **7× less search for every 10× more training**. Every seed's β was positive (0.77–0.92), so the hypothesis passed both of its tests.
+- On seed 681 the fit was **β = 0.90, R² = 0.98**. The first checkpoint needed about 1,387 positions per move to tie mat6, update 3,072 needed 17, and the final network tied it with no search at all.
+- The trend follows the same straight line Jones found in Hex, with a smaller trade (Jones: about 15× less search per 10× training).
+- **Fewer positions did not save time.** On one machine, the trained policy took about 0.021 s per game against 0.01 s for plain material search at equal strength, after 15 hours of training. With six-move search, though, the trained network scored 0.97–0.99 against mat6, where plain search topped out at 0.73.
 
 ### [From Static Prompts to Agentic Ranges: A Taxonomy of LLM Cybersecurity Benchmarks](research/from-static-prompts-to-agentic-ranges.pdf)
 
@@ -71,7 +72,7 @@ This essay builds from strings and subsequences to arch factorization and the un
 
 Best finish: **110 / 3,531 (top 3.1%)** in Predicting Smartphone Addiction (Playground Series S6E8).
 
-Final leaderboard placements from 15 Kaggle competitions:
+Final leaderboard placements from 16 Kaggle competitions:
 
 ### Research, featured, and simulation competitions
 
@@ -97,6 +98,7 @@ Final leaderboard placements from 15 Kaggle competitions:
 | Predicting Student Health Risk | Playground Series S6E7 | 1,343 / 3,355 | 40.0% |
 | Predicting F1 Pit Stops | Playground Series S6E5 | 1,324 / 3,022 | 43.8% |
 | Predicting Stellar Class | Playground Series S6E6 | 1,251 / 2,816 | 44.4% |
+| Predicting Credit Card Fraud | Playground Series S6E11 | 1,867 / 3,769 | 49.5% |
 
 ## Elsewhere
 
