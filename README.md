@@ -35,6 +35,17 @@ A blocky, isometric action RPG that runs in the browser, with a server-authorita
 - Built for school Chromebooks, phones and tablets, with keyboard, gamepad and touch controls
 - [Play IMSAcraft](https://upsidedownatlas.com/)
 
+### IMSA West Chess
+
+A school-only chess website I built and run for the students at my school (grades 1–8), made for school Chromebooks. Students sign up with a code from their teacher, with no email and no real names, so only the school can join. The source repository is private.
+
+- In one week in December 2026: **1,029 games** played by **105 players**, including **491 online games** between players and **426 rated games**
+- **2,975 puzzles** solved by 45 players that same week, including 75 puzzles of the day, plus 122 lessons and endgame drills finished
+- **106 new accounts** that week, for **155** in all, and **131 players** signed in
+- Play the computer at six Stockfish levels, rated online games, puzzles and Puzzle Rush, lessons, and teacher-run tournaments with a projector view
+- **TypeScript and React** client with **Stockfish** running in the browser, a **Node game server** that runs every online game and its clocks, and **Supabase** for accounts; deployed with Docker behind a Cloudflare Tunnel
+- Teacher tools: an admin page for the roster and fair play, and club and puzzle stats over 7, 30 and 90 days
+
 ## Research
 
 Papers from my graduate coursework in computer science at Ball State University.
