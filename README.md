@@ -72,7 +72,7 @@ This essay builds from strings and subsequences to arch factorization and the un
 
 Best finish: **110 / 3,531 (top 3.1%)** in Predicting Smartphone Addiction (Playground Series S6E8).
 
-Final leaderboard placements from 16 Kaggle competitions:
+Final leaderboard placements from 17 Kaggle competitions:
 
 ### Research, featured, and simulation competitions
 
@@ -80,6 +80,7 @@ Final leaderboard placements from 16 Kaggle competitions:
 | --- | --- | ---: | ---: |
 | Orbit Wars | Featured · Simulation | 998 / 4,729 | 21.1% |
 | The 2026 NeuroGolf Championship | Research | 692 / 2,963 | 23.4% |
+| Enveda CASMI 2026 - Molecule ID From Mass Spectra | Featured · Code | 1,999 / 7,425 | 26.9% |
 | BirdCLEF+ 2026 | Research · Code | 1,133 / 4,094 | 27.7% |
 | Biohub - Cell Tracking During Development | Research · Code | 1,411 / 3,947 | 35.7% |
 | The Pokémon Company - PTCG AI Battle Challenge Simulation | Featured · Simulation | 2,779 / 6,807 | 40.8% |
